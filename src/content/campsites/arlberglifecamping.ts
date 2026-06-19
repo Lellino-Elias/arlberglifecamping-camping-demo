@@ -1,5 +1,10 @@
 import type { CampsiteConfig } from "../types";
 
+/**
+ * ArlBerglife Camping & Ferienresort — Pettneu am Arlberg, Tirol.
+ * Inhalte 100 % aus der eigenen Quelle (raw/digest) abgeleitet. Du-Anrede durchgehend.
+ * Design: Original-Palette (kein theme), heroVariant "center".
+ */
 const IMG = "/campsites/arlberglifecamping";
 
 const arlberglifecamping: CampsiteConfig = {
@@ -13,86 +18,111 @@ const arlberglifecamping: CampsiteConfig = {
 
   heroVariant: "center",
 
-  claim: "Am Arlberg zuhause — Sommer wie Winter",
-  claimEmphasis: "Sommer wie Winter",
-  emailDetail: "die Lage direkt am größten Skigebiet Österreichs",
+  claim: "Dein Basislager am Arlberg",
+  claimEmphasis: "am Arlberg",
+  emailDetail: "euer Frühstücksbuffet mit frischen Eiern vom Pettneuer Bauer",
   intro:
-    "Am sonnigen Ortsrand von Pettneu, wenige Minuten von St. Anton am Arlberg, findest du unser kleines, familiengeführtes Ferienresort — Stellplatz, Apartment oder Lodge, Sommer wie Winter.",
+    "Mitten in den Tiroler Alpen, in sonniger Lage am Ortsrand von Pettneu und nur wenige Minuten von St. Anton — hier campst du Sommer wie Winter direkt an Wanderwegen und Skipisten.",
 
   statement: {
-    text: "Hier schnallst du die Skier direkt neben dem Platz an — und im Sommer starten 300 km Wanderwege vor dem Vorzelt.",
-    emphasis: "direkt neben dem Platz",
+    text: "Vom Stellplatz direkt hinein in die Bergwelt rund um St. Anton — Sommer wie Winter.",
+    emphasis: "Sommer wie Winter",
   },
 
   pillars: [
     {
-      title: "Sommer wie Winter aktiv",
-      text: "Direkt am Arlberg: im Winter Skifahren und Langlaufen, im Sommer Wandern und Biken gleich vor der Tür.",
-      image: { src: `${IMG}/gallery-27332bfea2.webp`, alt: "Wintercamping am ArlBerglife mit Camper und Blick auf die Arlberger Berge" },
+      title: "Camping zu jeder Jahreszeit",
+      text: "Stellplätze für Wohnmobil, Wohnwagen und Zelt — geöffnet im Sommer wie im tief verschneiten Winter.",
+      image: { src: `${IMG}/gallery-27332bfea2.webp`, alt: "Camper am ArlBerglife im Winter, mit Bergkulisse und Bach" },
     },
     {
-      title: "Stellplatz oder Lodge",
-      text: "Ob Wohnmobil, Wohnwagen, Zelt, Apartment oder Lodge — bei uns findest du deinen Platz am Berg.",
-      image: { src: `${IMG}/gallery-eb8d915828.webp`, alt: "Steinlodges des ArlBerglife Ferienresorts im Sommer" },
+      title: "Familiär geführtes Resort",
+      text: "Seit über 25 Jahren in der Hand von Familie Gröbner — vom kleinen Campingplatz zum 4-Sterne-Resort.",
+      image: { src: `${IMG}/gallery-012c24ffd3.webp`, alt: "Steinstele „Ferienresort“ mit Steinbock-Logo und Bergpanorama" },
     },
     {
-      title: "Klein und ausgezeichnet",
-      text: "Ein familiengeführtes Resort, von Campern zum drittbesten Platz zum Skifahren 2024 gewählt.",
-      image: { src: `${IMG}/gallery-012c24ffd3.webp`, alt: "Steinstele mit Steinbock-Logo des ArlBerglife Ferienresorts" },
+      title: "Apartments, Studios & Lodges",
+      text: "Lieber ein festes Dach? Moderne Lodges, Studios und Apartments aus heimischem Holz ergänzen den Platz.",
+      image: { src: `${IMG}/gallery-9c374154b2.webp`, alt: "Lodge-Schlafzimmer im modernen Tiroler Holzstil am ArlBerglife" },
     },
   ],
 
   usps: [
-    "Hunde willkommen & gratis",
+    "Hunde kostenfrei willkommen",
     "Skibus alle 15 Minuten",
-    "Kostenlose Sommerkarte",
     "Moderne Sanitäranlagen",
-    "Kostenloses WLAN",
-    "Brötchenservice",
+    "Frühstücksbuffet & Brötchen",
+    "Kostenloses WLAN am Platz",
   ],
 
   trust: {
-    heading: "Darauf ist am ArlBerglife Verlass",
-    headingEmphasis: "Verlass",
+    heading: "Klein, familiär und ganz vorne mit dabei",
+    headingEmphasis: "ganz vorne",
     intro:
-      "Moderne Sanitäranlagen, ein Aufenthaltsraum mit Küche rund um die Uhr, kostenloses WLAN und ein Frühstücksbuffet mit Bio-Eiern vom Pettneuer Bauern — und Hunde sind kostenfrei dabei.",
+      "Als kleiner, familiengeführter Campingplatz mischt das ArlBerglife ganz vorne mit: ausgezeichnet als einer der besten Plätze zum Skifahren, mit kurzen Wegen, ehrlichem Service und treuen Stammgästen.",
   },
 
   awards: [
     {
       label: "Campsite Award 2024 — 3. Platz „Bester Platz zum Skifahren“",
-      image: { src: `${IMG}/award-4eb096c55e.png`, alt: "Campsite Award 2024 — 3. Platz, Bester Platz zum Skifahren" },
+      image: { src: `${IMG}/award-4eb096c55e.png`, alt: "Auszeichnung Campsite Award 2024, 3. Platz Bester Platz zum Skifahren" },
     },
   ],
 
+  saison: { von: "Juni", bis: "September" },
+
   hero: {
-    aerial: { src: `${IMG}/gallery-baeaa733a5.webp`, alt: "Luftaufnahme des ArlBerglife Ferienresorts im Winter — verschneite Felder, Wohnmobile und das Dorf Pettneu" },
+    aerial: { src: `${IMG}/gallery-8f0c609153.webp`, alt: "ArlBerglife Camping im Sommer mit Wohnmobilen und Arlberger Bergen" },
   },
 
   camping: {
-    heading: "Dein Zuhause am Arlberg",
+    heading: "Camping am ArlBerglife",
     intro:
-      "Moderne Sanitäranlagen, ein Aufenthaltsraum mit Küche rund um die Uhr und gemütliche Apartments und Lodges — bei uns hast du alles für einen entspannten Aufenthalt.",
+      "Gepflegte Stellplätze von 30 bis 70 m², moderne Sanitäranlagen und alles für einen entspannten Tag — mitten in der Arlbergregion.",
     features: [
       {
         title: "Frühstücksbuffet",
-        text: "Regionales Frühstücksbuffet mit Bio-Eiern vom Pettneuer Bauern — oder Brötchen frisch vom heimischen Bäcker.",
-        image: { src: `${IMG}/gallery-56dc83ae34.webp`, alt: "Frühstücksbuffet im ArlBerglife Ferienresort" },
+        text: "Regionale Köstlichkeiten, Tiroler Marmeladen und frische Eier vom Pettneuer Bauer — jeden Morgen.",
+        image: { src: `${IMG}/gallery-56dc83ae34.webp`, alt: "Frühstücksbuffet am ArlBerglife mit regionalen Produkten" },
       },
       {
-        title: "Aufenthaltsraum 24/7",
-        text: "Gemütlicher Frühstücks- und Aufenthaltsraum mit Küche, TV und Kaffeemaschine, rund um die Uhr geöffnet.",
-        image: { src: `${IMG}/gallery-f4cae1112c.webp`, alt: "Holzvertäfelter Aufenthalts- und Frühstücksraum im ArlBerglife" },
+        title: "Aufenthaltsraum & Stube",
+        text: "Gemütliche Stube mit Kochgelegenheit, TV und Frühstücksraum — rund um die Uhr für dich geöffnet.",
+        image: { src: `${IMG}/gallery-f4cae1112c.webp`, alt: "Gemütliche Holzstube mit historischen Skifotos am ArlBerglife" },
       },
       {
-        title: "Helle Apartments",
-        text: "Moderne Apartments und Studios mit viel Holz, Bergblick und eigener Küchenzeile zum Wohlfühlen.",
-        image: { src: `${IMG}/gallery-0ca051fcff.webp`, alt: "Modernes Apartment mit Sitzecke im ArlBerglife" },
+        title: "Ferienanlage am Ortsrand",
+        text: "Stellplätze, Apartments und Lodges in sonniger Lage am Rand von Pettneu, nur Minuten von St. Anton.",
+        image: { src: `${IMG}/gallery-eb8d915828.webp`, alt: "Steinhäuser und Lodges der Ferienanlage ArlBerglife im Sommer" },
+      },
+    ],
+  },
+
+  mobilheime: {
+    heading: "Wohnen mit Tiroler Charme",
+    intro:
+      "Tiroler Charme trifft Moderne: Wer lieber ein festes Dach über dem Kopf hat, findet bei uns drei liebevoll eingerichtete Unterkunftskategorien.",
+    items: [
+      {
+        name: "60square Lodge",
+        kind: "Lodge für 4–5 Personen",
+        text: "Modernes heimisches Holz, private Sauna, Heuboden mit PlayStation und eigener Garten mit Weber-Grill.",
+        image: { src: `${IMG}/gallery-4d915f141a.webp`, alt: "60square Lodge mit Heuboden und Designerküche am ArlBerglife" },
+        features: ["Private Sauna", "Heuboden mit PlayStation", "Privater Garten & Grill"],
       },
       {
-        title: "Lodges mit Galerie",
-        text: "Charmante Lodges über zwei Ebenen mit Wohnküche — dein Rückzugsort nach einem langen Skitag.",
-        image: { src: `${IMG}/gallery-4d915f141a.webp`, alt: "Lodge mit Galerie und Wohnküche im ArlBerglife" },
+        name: "Studio",
+        kind: "Apartment für 2–3 Personen",
+        text: "44 m² offen und heimelig, mit Balkon, Infrarotkabine und Designerküche — ideal für den Urlaub zu zweit.",
+        image: { src: `${IMG}/gallery-0ca051fcff.webp`, alt: "Studio-Apartment mit Sofa, Esstisch und Designerküche" },
+        features: ["44 m² Wohnfläche", "Infrarotkabine", "Designerküche"],
+      },
+      {
+        name: "Apartment",
+        kind: "für bis zu 10 Personen",
+        text: "Rund 100 m² mit drei Schlafzimmern, drei Bädern und großzügigem Wohn- und Essbereich für Familien.",
+        image: { src: `${IMG}/gallery-8d2f1eb7fc.webp`, alt: "Apartment mit Designerküche und großem Essbereich am ArlBerglife" },
+        features: ["3 Schlafzimmer, 3 Bäder", "Designerküche", "Balkon mit Grill"],
       },
     ],
   },
@@ -102,42 +132,45 @@ const arlberglifecamping: CampsiteConfig = {
     modes: [
       {
         title: "Mit dem Auto",
-        text: "Über die S16 bis Abfahrt Flirsch oder St. Anton/St. Jakob, dann der Panoramastraße nach Pettneu folgen. Wohnmobile meiden die Ausfahrt Pettneu (Höhenbeschränkung).",
+        text: "Über die S 16 (Arlberg Schnellstraße), Ausfahrt Flirsch oder St. Anton/St. Jakob — die Ausfahrt Pettneu ist für Wohnmobile gesperrt. Dann der Panoramastraße B 316 bis Pettneu folgen.",
       },
       {
         title: "Mit der Bahn",
-        text: "Bahnhof St. Anton am Arlberg an der Arlbergbahn, von dort rund 10 Minuten mit Bus oder Taxi nach Pettneu.",
+        text: "Bahnhof St. Anton am Arlberg an der Arlbergbahn, rund 10 Fahrminuten entfernt — Wander- und Skibusse bringen dich weiter.",
       },
       {
-        title: "Anreise & Check-in",
-        text: "Check-in ab 13:00 Uhr. Zwischen 22:00 und 7:00 Uhr herrscht Nachtruhe — eine Anreise ist in dieser Zeit nicht möglich.",
+        title: "Gut zu wissen",
+        text: "Check-in ab 13:00 Uhr, Nachtruhe von 22:00 bis 7:00 Uhr — eine Anreise nach 22:00 Uhr ist nicht möglich.",
       },
     ],
   },
 
   galerie: {
-    heading: "Vom Pulverschnee bis zur Almwiese",
-    headingEmphasis: "Pulverschnee",
-    intro: "Ein paar Eindrücke von unserem Platz und der Arlbergregion — drinnen wie draußen, Sommer wie Winter.",
-    tag: "Sommer & Winter",
-    moreCount: 20,
+    heading: "Die Arlbergregion erleben",
+    headingEmphasis: "Arlbergregion",
+    intro:
+      "Über 300 km Wanderwege im Sommer, weltbekannte Skigebiete im Winter — ein paar Eindrücke aus der Region rund um den Platz.",
+    tag: "St. Anton · Pettneu · Stanzertal",
+    moreCount: 24,
     images: [
-      { src: `${IMG}/gallery-8f0c609153.webp`, alt: "Stellplätze am ArlBerglife im Sommer mit Wohnmobilen, grünen Birken und Blick auf die Arlberger Gipfel" },
-      { src: `${IMG}/gallery-9c374154b2.webp`, alt: "Lodge-Schlafzimmer aus altem Holz im ArlBerglife" },
-      { src: `${IMG}/gallery-8d2f1eb7fc.webp`, alt: "Apartment mit Wohnküche und Balkon zum Wald" },
-      { src: `${IMG}/gallery-ef015981ae.webp`, alt: "Wanderweg mit Alpenrosen hoch über dem Stanzertal" },
+      { src: `${IMG}/gallery-baeaa733a5.webp`, alt: "Luftaufnahme des ArlBerglife Ferienresorts im verschneiten Stanzertal" },
+      { src: `${IMG}/gallery-ef015981ae.webp`, alt: "Wanderin mit Alpenrosen und Bergpanorama in der Arlbergregion" },
+      { src: `${IMG}/gallery-702a4d5528.webp`, alt: "Familie auf einer Almwiese mit Blick auf die Lechtaler Alpen" },
+      { src: `${IMG}/gallery-db5a3a8546.webp`, alt: "Winterwanderung im verschneiten Skigebiet rund um St. Anton" },
     ],
   },
 
   booking: {
-    heading: "Sichere dir deinen Platz am Arlberg",
-    headingEmphasis: "am Arlberg",
-    intro: "Sag uns Zeitraum und Personenzahl — wir melden uns persönlich mit deiner Verfügbarkeit zurück.",
+    heading: "Sichere dir deinen Stellplatz in Pettneu",
+    headingEmphasis: "deinen Stellplatz",
+    intro:
+      "Wähle Zeitraum und Personen — wir melden uns persönlich mit deiner Verfügbarkeit. Zahlung vor Ort bar oder per Überweisung.",
     pricesArePlaceholder: false,
-    priceNote: "ab-Preise Frühjahr & Herbst · Stellplatz inkl. 2 Personen & Strom · zzgl. Tourismusabgabe € 5 pro Person/Nacht",
+    priceNote:
+      "ab-Preise Vor- & Nachsaison · Stellplatz inkl. 2 Personen & Strom · zzgl. Tourismusabgabe € 5 pro Person/Nacht · Hunde frei",
     highlight: {
-      title: "Hunde kostenfrei",
-      text: "Dein Vierbeiner campt gratis mit — auf unserem Gelände gibt es einen kleinen Bach zum Abkühlen.",
+      title: "Hunde frei",
+      text: "Dein Vierbeiner ist herzlich willkommen — und übernachtet kostenfrei mit.",
     },
     categories: [
       { id: "stellplatz", label: "Stellplatz", perNight: 43, perExtraGuest: 10 },
@@ -157,16 +190,23 @@ const arlberglifecamping: CampsiteConfig = {
   languages: ["DE", "EN"],
 
   nav: [
-    { label: "Camping", href: "#camping", children: [
-      { label: "Ausstattung", href: "#camping" },
-      { label: "Apartments & Lodges", href: "#camping" },
-    ]},
-    { label: "Preise & Lage", href: "#booking", children: [
-      { label: "Preise", href: "#booking" },
-      { label: "Anreise", href: "#anreise" },
-    ]},
-    { label: "Galerie", href: "#galerie" },
-    { label: "Kontakt", href: "#kontakt" },
+    {
+      label: "Camping",
+      href: "#camping",
+      children: [
+        { label: "Ausstattung", href: "#camping" },
+        { label: "Unterkünfte", href: "#mobilheime" },
+      ],
+    },
+    { label: "Region", href: "#galerie" },
+    {
+      label: "Preise & Lage",
+      href: "#booking",
+      children: [
+        { label: "Preise", href: "#booking" },
+        { label: "Anreise", href: "#anreise" },
+      ],
+    },
   ],
 };
 
